@@ -1,0 +1,19 @@
+# Django
+__pycache__/
+*.pyc
+*.log
+.env
+db.sqlite3
+media/
+staticfiles/
+venv/
+env/
+
+# Angular
+node_modules/
+dist/
+
+# OS / IDE
+.vscode/
+.idea/
+.DS_Store
