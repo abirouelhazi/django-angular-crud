@@ -62,7 +62,7 @@ cd backend
 pip install -r requirements.txt
 python manage.py migrate
 python manage.py runserver
-
+```
 Backend runs on:
 http://127.0.0.1:8000
 
@@ -71,7 +71,7 @@ http://127.0.0.1:8000
 cd frontend
 npm install
 ng serve
-
+```
 Frontend runs on:
 http://localhost:4200
 
